@@ -37,7 +37,7 @@ loglik_gmm <- function(y,sims,G){
 }
 
 # prior
-logprior_gmm_marginal <- function(sims,G) {
+logprior <- function(sims,G) {
   mus = sims[,,1]
   sigma_squs = sims[,,2]
   pis = sims[,,3]
@@ -66,7 +66,7 @@ logposty = function(y,sims){
     mask = (((pis > 0) & (pis[,1]<=1)) & (sigma_squs>0))
   }
     
-  l_total = suppressWarnings(loglik_gmm(y,sims,G)+logprior_gmm_marginal(sims,G))
+  l_total = suppressWarnings(loglik_gmm(y,sims,G)+logprior(sims,G))
   l_total[exp(rowSums(log(mask)))==0] = -Inf
   # browser()
   return(l_total)
