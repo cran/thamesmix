@@ -2,7 +2,7 @@ Package: thamesmix
 Type: Package
 Title: Truncated Harmonic Mean Estimator of the Marginal Likelihood for
         Mixtures
-Version: 0.1.4
+Version: 0.1.5
 Authors@R: 
     c(person(given = "Martin",
     family = "Metodiev",
@@ -31,9 +31,9 @@ Imports: stats, sparsediscrim, quadprog, igraph, gor, Rfast, mvtnorm,
 VignetteBuilder: knitr
 Suggests: multimode, knitr, bayesmix, label.switching, LaplacesDemon,
         markdown
-Config/roxygen2/version: 8.1.0
+Config/roxygen2/version: 8.1.1
 NeedsCompilation: no
-Packaged: 2026-09-14 11:00:43 UTC; metodiev
+Packaged: 2026-12-07 19:56:05 UTC; martin
 Author: Martin Metodiev [aut, cre, cph] (ORCID:
     <https://orcid.org/0009-0000-9432-3756>),
   Nicholas J. Irons [aut] (ORCID:
@@ -41,4 +41,4 @@ Author: Martin Metodiev [aut, cre, cph] (ORCID:
   Marie Perrot-Dockès [aut]
 Maintainer: Martin Metodiev <m.metodiev@tutanota.com>
 Repository: CRAN
-Date/Publication: 2026-09-14 20:20:02 UTC
+Date/Publication: 2026-12-07 21:10:02 UTC
